@@ -1,0 +1,10 @@
+[package]
+name = "parse-typescript"
+version = "0.1.0"
+edition = "2021"
+
+# See more keys and their definitions at https://doc.rust-lang.org/cargo/reference/manifest.html
+
+[dependencies]
+swc_ecma_parser = "0.108.1"
+swc_common = "0.20.2"
